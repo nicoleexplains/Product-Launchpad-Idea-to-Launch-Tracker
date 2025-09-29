@@ -1,0 +1,81 @@
+
+import { Feature, FeatureStage } from './types';
+
+export const initialFeatures: Feature[] = [
+  {
+    id: 'feat-1',
+    name: 'AI-Powered Dashboard Widgets',
+    description: 'Automatically generate relevant dashboard widgets based on user behavior.',
+    stage: FeatureStage.Development,
+    linkedFeedback: [
+      { id: 'fb-1', source: 'Pendo', quote: 'I never know what to put on my dashboard.', customer: 'Acme Inc.' },
+      { id: 'fb-2', source: 'Intercom', quote: 'Can you make the dashboard setup easier?', customer: 'Globex Corp.' },
+    ],
+    estimatedValue: 150000,
+    actualCost: 65000,
+    timeSpent: 450,
+    createdAt: new Date('2023-10-01'),
+  },
+  {
+    id: 'feat-2',
+    name: 'One-Click Pendo Integration',
+    description: 'Connect Pendo accounts with a single click to import user feedback.',
+    stage: FeatureStage.Launched,
+    linkedFeedback: [
+      { id: 'fb-3', source: 'Survey', quote: 'Getting data from Pendo is too manual.', customer: 'Stark Industries' },
+    ],
+    estimatedValue: 80000,
+    actualCost: 30000,
+    timeSpent: 200,
+    createdAt: new Date('2023-08-15'),
+  },
+  {
+    id: 'feat-3',
+    name: 'Team Collaboration Spaces',
+    description: 'Create shared spaces for teams to discuss and prioritize features.',
+    stage: FeatureStage.Discovery,
+    linkedFeedback: [
+       { id: 'fb-4', source: 'Support Ticket', quote: 'We need a better way to collaborate on feature ideas.', customer: 'Wayne Enterprises' },
+       { id: 'fb-5', source: 'Intercom', quote: 'Hard to keep track of conversations about roadmap items.', customer: 'Cyberdyne Systems' },
+    ],
+    estimatedValue: 250000,
+    actualCost: 0,
+    timeSpent: 0,
+    createdAt: new Date('2023-11-05'),
+  },
+    {
+    id: 'feat-4',
+    name: 'Value Trace Metric Report',
+    description: 'Generate a quarterly report on the ROI of all launched features.',
+    stage: FeatureStage.Launched,
+    linkedFeedback: [
+       { id: 'fb-6', source: 'Pendo', quote: 'I want to see the impact of our work.', customer: 'Ollivanders' },
+    ],
+    estimatedValue: 50000,
+    actualCost: 45000,
+    timeSpent: 300,
+    createdAt: new Date('2023-09-20'),
+  },
+  {
+    id: 'feat-5',
+    name: 'Dark Mode Theme',
+    description: 'A new dark mode theme for improved visibility in low-light environments.',
+    stage: FeatureStage.Testing,
+    linkedFeedback: [],
+    estimatedValue: 20000,
+    actualCost: 15000,
+    timeSpent: 100,
+    createdAt: new Date('2023-11-10'),
+  },
+  {
+    id: 'feat-6',
+    name: 'Mobile App Push Notifications',
+    description: 'Send push notifications for important updates and mentions.',
+    stage: FeatureStage.Idea,
+    linkedFeedback: [],
+    estimatedValue: 120000,
+    actualCost: 0,
+    timeSpent: 0,
+    createdAt: new Date('2023-11-20'),
+  },
+];

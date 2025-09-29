@@ -1,0 +1,5 @@
+{
+  "name": "Product Launchpad: Idea-to-Launch Tracker",
+  "description": "A product management tool that integrates with product discovery and customer feedback. It links new features on the roadmap directly back to original customer requests and tracks a 'Value Trace' metric to compare estimated business value against actual cost and time.",
+  "requestFramePermissions": []
+}
